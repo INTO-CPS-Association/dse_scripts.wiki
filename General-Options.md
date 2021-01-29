@@ -33,6 +33,7 @@ In this example the values for each of the required parameters would be:
 - `dsepath`: `DSEs\new-dse\new-dse.dse.json`
 - `coepath`: `Multi-models\mm-new\co-sim\coe.json`
 
+Information on how to set up the json files is in [Setting Up Exhaustive Search DSE](https://github.com/INTO-CPS-Association/dse_scripts/wiki/Setting-Up-Exhaustive-Search-DSE) and [Setting Up Genetic Algorithm DSE](https://github.com/INTO-CPS-Association/dse_scripts/wiki/Setting-Up-Genetic-Algorithm-DSE).
 
 ## Optional Command Line Arguments
 
