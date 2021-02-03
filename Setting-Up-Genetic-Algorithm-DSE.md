@@ -91,7 +91,7 @@ Json Option | Optional | Default Value | Possible Values | Description
 `diversityFunctionArgs` | True | [] | See: [diversityFunctionArgs](#diversityFunctionArgs) | Arguments to pass to the diversity function
 
 Each of the arguments are context sensitve and thus relevant options are shown below in the format:
-- <Option Selected> - <argumets>
+- \<Option Selected\> - \<argumets\>
 
 ## scenarioArgs
 - nGens - N/A
