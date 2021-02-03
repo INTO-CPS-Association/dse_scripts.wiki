@@ -21,6 +21,8 @@ C:
         ├── DSEs
         │   └── new-dse
         │       └── new-dse.dse.json
+        ├── FMUs
+        │   └── <.fmu files>
         ├── Multi-models
         │   └── mm-new
         │       └── co-sim
