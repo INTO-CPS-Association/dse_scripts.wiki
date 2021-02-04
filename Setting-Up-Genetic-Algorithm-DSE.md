@@ -77,7 +77,7 @@ Json Option | Optional | Default Value | Possible Values | Description
 `maxGenerations` | False | N/A | Natural numbers (sans 0) | The maximum number of generations to run (in the case `nGens` is selected this is the number of gernetions that will be run)
 `scenarioArgs` | If `nGens` is selected | N/A | See: [scenarioArgs](#scenarioArgs) | Arguments to use for scenario
 `useRawRanknig` | True | False | boolean value | Should the raw ranking be used when ranking organisms
-`rankingFunctionArgs` | True | [True] | Array starting with boolean value | Arguments to pass to ranking function
+`rankingFunctionArgs` | False | [True, string] | Array starting with boolean value and then a string | Arguments to pass to ranking function, the first argument is the if higher fitnesses are better, the second value is the key to look for in the objectives.json file to use as the ranking
 `selectionFunction` | True | Ranked | `Ranked`, `RandomSelection`, `RouletteWheel`, `TournamentMax`, `TournamentMin` | Which selection function should be used. ***Note*: `useRawRanking` must be False when using `Ranked` selection`**
 `selectionFunctionArgs`| True | [] | See: | Arguments to pass to the selection function
 `crossingFunction` | True | SBX | `SBX`, `BLX`, `UniformCrossing`, `NPointCrossing` | The crossing function to use
